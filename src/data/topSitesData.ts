@@ -334,6 +334,18 @@ export const TOP_SITES_DIRECTORY: TopSite[] = [
     isPopular: true
   },
   {
+    id: 'ts-osint-usersearch',
+    name: 'UserSearch',
+    url: 'https://usersearch.com/',
+    category: 'OSINT & Intelligence',
+    description: 'Public and premium username, email and phone research in one platform. Some username searches need no account; full access requires an account and premium data is paid.',
+    tags: ['osint', 'username', 'email', 'phone', 'freemium'],
+    suggestedFolder: 'OSINT/Entity Search',
+    similarSites: ['Epieos'],
+    badge: 'FREEMIUM',
+    isPopular: false
+  },
+  {
     id: 'ts-osint-6',
     name: 'Hunter.io',
     url: 'https://hunter.io',
